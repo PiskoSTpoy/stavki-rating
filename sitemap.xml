@@ -1402,4 +1402,24 @@
     <loc>https://stavki-rating.ru/novosti-pochemu-menyayut-myachi-v-tennise</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-koridor-v-tennise-aut-ili-net</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-mikst-v-tennise-pravila-reshayushchego-ochka</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-parnyj-tennis-pravila-podachi-i-priema</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-tennis-na-kolyaskah-dva-otskoka</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-udar-s-leta-v-tennise-kogda-mozhno</loc>
+    <priority>0.7</priority>
+  </url>
   </urlset>
