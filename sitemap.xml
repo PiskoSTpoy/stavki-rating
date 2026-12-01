@@ -1442,4 +1442,24 @@
     <loc>https://stavki-rating.ru/novosti-vysota-setki-v-bolshom-tennise</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-antenna-v-volejbole-vysota</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-razmery-volejbolnoj-ploshchadki</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-ves-volejbolnogo-myacha-v-grammah</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-vysota-volejbolnoj-setki-muzhchiny-zhenshchiny</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-zona-podachi-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
   </urlset>
