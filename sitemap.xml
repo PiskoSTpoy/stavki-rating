@@ -1482,4 +1482,24 @@
     <loc>https://stavki-rating.ru/novosti-pri-podache-myach-kosnulsya-setki-volejbol</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-mozhet-li-libero-podavat</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-perehod-igrokov-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-skolko-sekund-na-podachu-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-skolko-tajm-autov-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-skolko-zamen-v-volejbole-za-partiyu</loc>
+    <priority>0.7</priority>
+  </url>
   </urlset>
