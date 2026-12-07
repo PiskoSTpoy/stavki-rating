@@ -1502,4 +1502,24 @@
     <loc>https://stavki-rating.ru/novosti-skolko-zamen-v-volejbole-za-partiyu</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-ataka-s-zadnej-linii-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-libero-kapitan-komandy</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-mozhet-li-libero-atakovat</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-myach-kosnulsya-potolka-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-odnovremennoe-kasanie-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
   </urlset>
