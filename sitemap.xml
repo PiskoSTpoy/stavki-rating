@@ -1542,4 +1542,24 @@
     <loc>https://stavki-rating.ru/novosti-zaslon-pri-podache-v-volejbole</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-oboyudnaya-oshibka-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-pereryv-mezhdu-partiyami-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-podacha-do-svistka-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-smena-storon-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-zherebevka-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
   </urlset>
