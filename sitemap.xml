@@ -1562,4 +1562,24 @@
     <loc>https://stavki-rating.ru/novosti-zherebevka-v-volejbole</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-diskvalifikaciya-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-krasnaya-kartochka-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-udalenie-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-zaderzhka-igry-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-zheltaya-kartochka-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
   </urlset>
