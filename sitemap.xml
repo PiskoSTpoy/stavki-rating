@@ -1602,4 +1602,24 @@
     <loc>https://stavki-rating.ru/novosti-skolko-zameshchenij-libero</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-blok-svyazuyushchego-zadnej-linii</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-mozhno-li-blokirovat-peredachu-svyazuyushchego</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-myach-porval-setku-v-volejbole</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-myach-za-antennoj-kak-vernut</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-vtoroe-kasanie-myach-v-setku</loc>
+    <priority>0.7</priority>
+  </url>
   </urlset>
