@@ -1662,4 +1662,24 @@
     <loc>https://stavki-rating.ru/novosti-podacha-v-parnom-nastolnom-tennise</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-kto-pervyj-podaet-nastolnyj-tennis</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-polotence-nastolnyj-tennis-shest-ochkov</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-pravilo-13-udarov-nastolnyj-tennis</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-smena-storon-nastolnyj-tennis</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-tajm-aut-nastolnyj-tennis-dosrochno</loc>
+    <priority>0.7</priority>
+  </url>
   </urlset>
