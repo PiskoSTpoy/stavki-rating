@@ -1702,4 +1702,24 @@
     <loc>https://stavki-rating.ru/novosti-zamena-raketki-nastolnyj-tennis</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-dvojnoj-udar-v-badmintone</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-kasanie-setki-v-badmintone</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-oshibka-podachi-v-badmintone</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-spornyj-pereigrovka-v-badmintone</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://stavki-rating.ru/novosti-volan-na-linii-v-badmintone</loc>
+    <priority>0.7</priority>
+  </url>
   </urlset>
